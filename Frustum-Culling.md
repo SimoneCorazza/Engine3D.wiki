@@ -1,5 +1,3 @@
-# Frustum Culling
-
 The frustum culling is an algorithm that can detect the actors (meshes) that are outside of the field of view of the camera. In that way we can avoid rendering them, saving CPU and GPU time.
 
 ## Implementation
