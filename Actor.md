@@ -5,7 +5,7 @@ An actor is represented with a class [`Actor`](https://github.com/SimoneCorazza/
 
 An actor is composed by:
 
-* A [`Model`](https://en.wikipedia.org/wiki/Model) that represents graphically the actor.
+* A [`Model`](https://github.com/SimoneCorazza/Engine3D/wiki/Model) that represents graphically the actor.
 * A `glm::mat4` that represent the actor position, scale and location on the scene.
 
 
