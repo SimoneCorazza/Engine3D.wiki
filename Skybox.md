@@ -16,7 +16,7 @@ The main problem with the skybox is to map the texture to the vertexes of the me
 
 [[/images/skybox.png]]
 
-A naive solution can be mapping each face to the cube. But in this way on the edges of the box we can see some noise caused by the texture filters that take in account textel outsede the given coordinates.
+A naive solution can be mapping each face to the cube. But in this way on the edges of the box we can see some noise caused by the texture filters that take in account textel outside the given coordinates.
 
 To solve this issue:
 
