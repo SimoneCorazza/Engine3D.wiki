@@ -1,6 +1,6 @@
 A material is a set of proprieties used to represent a mesh.
 
-A material is represented by its class [`Material`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/Material.h)
+A material is represented by its class [`Material`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/Material.hpp)
 
 ## Composition
 

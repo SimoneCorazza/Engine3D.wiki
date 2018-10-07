@@ -1,4 +1,4 @@
-There are mainly two classes: [`RenderingEngine`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/RenderingEngine.h) and [`Camera`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/Camera.h), the other classes are post-process shaders and parameters for them.
+There are mainly two classes: [`RenderingEngine`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/RenderingEngine.hpp) and [`Camera`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/Camera.hpp), the other classes are post-process shaders and parameters for them.
 
 ## In the Camera class
 
@@ -12,7 +12,7 @@ The **Ping-Pong** technique does so by rendering a post-effect on the first text
 
 ## PostProcessShaders
 
-[`PostProcessShader`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/PostProcessShader.h) is an abstract class that every post process shader class must inherit from. `PostProcessShader` superclass handles:
+[`PostProcessShader`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/PostProcessShader.hpp) is an abstract class that every post process shader class must inherit from. `PostProcessShader` superclass handles:
 
 1. The vertex shader, but you can use another if desired, even if you have to pay attention to the fact that the draw call is in the base class
 2. The draw call (the buffer used is stored in the RenderingEngine class)

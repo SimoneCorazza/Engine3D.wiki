@@ -1,5 +1,5 @@
 Borrowing this concept from the **Unreal Engine** an actor is simply an object that can be placed on a scene.
-An actor is represented with a class [`Actor`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/Actor.h).
+An actor is represented with a class [`Actor`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/Actor.hpp).
 
 ## Composition
 

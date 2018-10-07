@@ -1,4 +1,4 @@
-[```ModelShader```](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/ModelShader.h) is an abstract class made to represent a generic interface for a shader that render a model.
+[```ModelShader```](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/ModelShader.hpp) is an abstract class made to represent a generic interface for a shader that render a model.
 
 Abstract method that an abstract class should implement:
 * ```ModelShader::SetSceneLights``` Sets the lights source of the scene

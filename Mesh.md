@@ -1,6 +1,6 @@
 A mesh is a set of vertexes combined together in faces (in this case triangles) to form a 3D shape.
 
-A mesh is represented in this engine by the class [`Mesh`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/Mesh.h).
+A mesh is represented in this engine by the class [`Mesh`](https://github.com/SimoneCorazza/Engine3D/blob/master/Engine3D/Mesh.hpp).
 
 ## Composition
 
